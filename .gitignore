@@ -35,6 +35,7 @@ bower_components
 .lock-wscript
 
 # Compiled binary addons (https://nodejs.org/api/addons.html)
+/build
 build/Release
 
 # Dependency directories
@@ -106,6 +107,7 @@ dist
 
 # Docusaurus cache and generated files
 .docusaurus
+.cache-loader
 
 # Serverless directories
 .serverless/
@@ -141,3 +143,8 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# MISC
+
+.DS_Store
+
