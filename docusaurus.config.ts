@@ -6,12 +6,16 @@ import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
   title: 'Cutie Hack 2026 Resource Hub',
-  tagline: 'Dinosaurs are cool',
-  favicon: 'img/favicon.ico',
+  tagline: 'Everything you need to for Cutie Hack 2026',
+  favicon: 'img/logo.svg',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
-    v4: true, // Improve compatibility with the upcoming Docusaurus v4
+    v4: true,
+    faster: {
+      rspackBundler: false,
+      rspackPersistentCache: false,
+    },
   },
 
   // Set the production url of your site here
@@ -21,9 +25,9 @@ const config: Config = {
   baseUrl: '/',
 
   // GitHub pages deployment config.
-  // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'facebook', // Usually your GitHub org/user name.
-  projectName: 'docusaurus', // Usually your repo name.
+  // If you aren't using GitHub pages, you don't need these.  
+  organizationName: 'cutiehack-ucr',
+  projectName: 'resource-hub',
 
   onBrokenLinks: 'throw',
 
@@ -41,8 +45,7 @@ const config: Config = {
       {
         docs: {
           sidebarPath: './sidebars.ts',
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
+          routeBasePath: '/',
           // editUrl:
           //   'https://github.com/cutiehack-ucr/resource-hub',
         },
@@ -60,20 +63,14 @@ const config: Config = {
       respectPrefersColorScheme: true,
     },
     navbar: {
-      title: 'Home',
+      title: 'Resource Hub',
       logo: {
-        alt: 'My Site Logo',
+        alt: 'Cutie Hack 2026 Logo',
         src: 'img/logo.svg',
       },
       items: [
         {
-          type: 'docSidebar',
-          sidebarId: 'tutorialSidebar',
-          position: 'left',
-          label: 'Resource Hub',
-        },
-        {
-          href: 'https://discord.gg/6gMawvKehM',
+          href: 'https://discord.gg/33JTAhGHuu',
           label: 'Discord',
           position: 'right',
         },
@@ -85,14 +82,14 @@ const config: Config = {
       ],
     },
     footer: {
-      style: 'dark',
+      style: 'light',
       links: [
         {
           title: 'Docs',
           items: [
             {
               label: 'Resource Hub',
-              to: '/docs/about',
+              to: '/',
             },
           ],
         },
@@ -101,7 +98,7 @@ const config: Config = {
           items: [
             {
               label: 'Discord',
-              href: 'https://discord.gg/6gMawvKehM',
+              href: 'https://discord.gg/33JTAhGHuu',
             },
             {
               label: 'Instagram',
