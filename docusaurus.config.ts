@@ -7,7 +7,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 const config: Config = {
   title: 'Cutie Hack 2026 Resource Hub',
   tagline: 'Everything you need to for Cutie Hack 2026',
-  favicon: 'img/favicon.ico',
+  favicon: 'img/logo.svg',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
@@ -70,7 +70,7 @@ const config: Config = {
       },
       items: [
         {
-          href: 'https://discord.gg/6gMawvKehM',
+          href: 'https://discord.gg/33JTAhGHuu',
           label: 'Discord',
           position: 'right',
         },
@@ -98,7 +98,7 @@ const config: Config = {
           items: [
             {
               label: 'Discord',
-              href: 'https://discord.gg/6gMawvKehM',
+              href: 'https://discord.gg/33JTAhGHuu',
             },
             {
               label: 'Instagram',
